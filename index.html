@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+
+    <!-- CSS External-->
+    <link rel="stylesheet" href="css\style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Header Content -->
+    <header class="main-header bg-white shadow-md">
+    <!-- Logo Website -->
+    <div class="logo w-12 h-12 rounded-full flex items-center justify-center text-black font-bold text-sm">
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul class="flex gap-4 items-center">
+        <li><a class="nav-link" href="#Home">Home</a></li>
+        <li><a class="nav-link" href="#OurProfile">Our Profile</a></li>
+        <li><a class="nav-link" href="#Portofolio">Portofolio</a></li>
+        <li><a class="nav-link" href="#MessageUs">Message Us</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+        <!--Home Section-->
+        <section id="Home" class="w-full h-[578px] flex flex-col items-start justify-start px-36 py-10 shadow-md bg-slate-100">
+            <h1 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-2">
+                Hi <span id="username"></span>, Welcome To My Website
+            </h1>
+            <p class="text-sm sm:text-base md:text-lg lg:text-xl">
+                This is the first training session
+            </p>
+        </section>
+
+        <hr>
+
+        <!--Our Headquarter Section-->
+        <section id="OurProfile" class="min-h-[450px] flex flex-col items-start justify-start px-36 py-10 shadow-md bg-gray-100">
+        <h1 class="text-3xl md:text-4xl font-bold mb-6">Our Headquarter</h1>
+
+        <div class="flex flex-wrap justify-start gap-30 px-25 py-10">
+            <!-- Jakarta -->
+            <div class="flex flex-col items-center">
+                <div class="w-40 h-40 rounded-full bg-blue-500 flex items-center justify-center text-white text-xl font-semibold shadow-lg">
+                    Jakarta
+                </div>
+            <p class="mt-2 text-lg font-medium">Jakarta</p>
+            </div>
+
+            <!-- Bandung -->
+            <div class="flex flex-col items-center">
+                <div class="w-40 h-40 rounded-full bg-green-500 flex items-center justify-center text-white text-xl font-semibold shadow-lg">
+                    Bandung
+                </div>
+            <p class="mt-2 text-lg font-medium">Bandung</p>
+            </div>
+
+            <!-- Surabaya -->
+            <div class="flex flex-col items-center">
+                <div class="w-40 h-40 rounded-full bg-red-500 flex items-center justify-center text-white text-xl font-semibold shadow-lg">
+                    Surabaya
+                </div>
+            <p class="mt-2 text-lg font-medium">Surabaya</p>
+            </div>
+        </div>
+        </section>
+
+        <hr>
+
+        <!-- Message Us Section -->
+        <section id="MessageUs" class="min-h-[600px] flex flex-col justify-start items-start px-36 py-10 shadow-md bg-indigo-50">
+            <h1 class="text-2xl md:text-3xl font-bold mb-6">Message Us</h1>
+
+            <div class="flex flex-col md:flex-row gap-8 w-full">
+                
+                <!-- Form Section -->
+                <form id="contactForm" class="flex-1">
+                    <div class="mb-4">
+                        <label for="name" class="block mb-1">Nama:</label>
+                        <input type="text" id="name" name="name" required class="border p-2 rounded w-full bg-white">
+                    </div>
+                    <div class="mb-4">
+                        <label for="dob" class="block mb-1">Tanggal Lahir:</label>
+                        <input type="date" id="dob" name="dob" required class="border p-2 rounded w-full bg-white">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block mb-1">Jenis Kelamin:</label>
+                        <div class="flex gap-4">
+                        <label><input type="radio" name="gender" value="Laki-Laki" required> Laki-Laki</label>
+                        <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <label for="message" class="block mb-1">Pesan:</label>
+                        <textarea id="message" name="message" rows="4" required class="border p-2 rounded w-full bg-white"></textarea>
+                    </div>
+                    <button type="submit" class="border bg-gray-100 text-black p-2 rounded w-full">Submit</button>
+                </form>
+
+                <!-- Display Section -->
+                <div id="output" class="border flex-1 p-4 rounded shadow py-10 bg-white">
+                    <p><strong>Current time:</strong> <span id="currentTime"></span></p><br>
+                    <p><strong>Nama:</strong> <span id="outputName"></span></p>
+                    <p><strong>Tanggal Lahir:</strong> <span id="outputDob"></span></p>
+                    <p><strong>Jenis Kelamin:</strong> <span id="outputGender"></span></p>
+                    <p><strong>Pesan:</strong> <span id="outputMessage"></span></p>
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+    </main>
+
+    <!-- Footer Content -->
+    <footer>
+        <div class="text-right p-8 px-15">
+            Created By Ridwan Najib
+        </div>
+
+    </footer>
+    
+    <script src="js\script.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+.logo {
+    height: 80px;
+    width: 80px;
+    border-radius: 100%;
+    background-image: url(https://cdn.brandfetch.io/idOlCxDOEn/w/180/h/180/theme/light/logo.png?c=1bxid64Mup7aczewSAYMX&t=1756870049281);
+    background-size: cover;
+    background-position: center;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 85px 10px 35px;
+}
+
+.nav-link {
+  display: inline-block;
+  width: 140px;
+  text-align: center;
+  padding: 8px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #000;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #f0f0f0;
+}
+
